@@ -8,6 +8,29 @@ Job applications: cover letter, CV, job matching, quality score, live editor and
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic and German; the agent answers in your language.
 
+## Features
+
+- Reads the job ad and your CV, and shows which requirements you match and which are missing.
+- Writes a tailored cover letter and CV, including keywords for applicant tracking systems.
+- Gives each application a quality score, with a live editor to adjust it.
+- Exports to PDF and DOCX with professional templates.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Here's the job ad and my CV, write my application
+
+> How well does my CV match this job?
+
+> Make my cover letter shorter and stronger
+
+> Export my application as PDF
+
+## What you get
+
+A matched cover letter and CV, a quality score, and PDF/DOCX files.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -34,6 +57,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتقارن سيرتك الذاتية مع الإعلان، وبتكتبلك رسالة تقديم وCV مفصّلين عليه، مع تقييم للجودة وتصدير PDF وDOCX.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/job-application-and-cv-builder-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
